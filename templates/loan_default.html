@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loan Default Predictor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      animation: gradientShift 8s ease infinite alternate;
+    }
+
+    @keyframes gradientShift {
+      0% { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+      100% { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 40px 50px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 420px;
+      color: white;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-top: 12px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    input[type="number"] {
+      padding: 10px 14px;
+      margin-top: 6px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      background: rgba(255, 255, 255, 0.9);
+      font-size: 14px;
+      transition: box-shadow 0.3s ease, transform 0.2s ease;
+    }
+
+    input[type="number"]:focus {
+      box-shadow: 0 0 0 3px rgba(37, 117, 252, 0.4);
+      transform: scale(1.03);
+    }
+
+    input[type="submit"] {
+      margin-top: 25px;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background: linear-gradient(90deg, #38f9d7, #43e97b);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Loan Default Predictor</h1>
+    <form method="post">
+      <label>Enter Gender:</label>
+      <input type="number" name="gender" placeholder="Enter Gender (e.g., 0 or 1)" required>
+
+      <label>Enter Age:</label>
+      <input type="number" name="age" placeholder="Enter Age" required>
+
+      <label>Enter Income:</label>
+      <input type="number" name="income" placeholder="Enter Income" required>
+
+      <label>Enter Loan Amount:</label>
+      <input type="number" name="loan_amt" placeholder="Enter Loan Amount" required>
+
+      <label>Enter Loan Term:</label>
+      <input type="number" name="loan_term" placeholder="Enter Loan Term (months)" required>
+
+      <label>Enter Credit Score:</label>
+      <input type="number" name="credit_score" placeholder="Enter Credit Score" required>
+
+      <label>Enter Employment Status:</label>
+      <input type="number" name="emp_status" placeholder="Enter Employment Status" required>
+
+      <label>Enter Marital Status:</label>
+      <input type="number" name="marital_status" placeholder="Enter Marital Status" required>
+
+      <label>Enter Previous Defaults:</label>
+      <input type="number" name="prev_defaults" placeholder="Enter Previous Defaults" required>
+
+      <input type="submit" value="Predict">
+    </form>
+  </div>
+</body>
+</html>
